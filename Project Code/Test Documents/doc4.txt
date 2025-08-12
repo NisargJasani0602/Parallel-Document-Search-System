@@ -1,0 +1,1 @@
+MPI is widely used in academia and industry for parallel computing with applications in fields such as engineering, physics, and chemistry.
